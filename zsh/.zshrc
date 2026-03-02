@@ -58,11 +58,14 @@ export EDITOR='nvim'
 # Aliases
 alias vim='nvim'
 alias v='nvim'
-alias cc='claude-chill claude'
+alias cc='happier claude'
 
 # Zsh options
 setopt nocaseglob  # Case insensitive globbing
 setopt correct     # Spelling correction
+
+# Prevent zsh correction on gwt args (.. and ... are valid navigation commands)
+alias gwt='nocorrect gwt'
 
 # ============================================================================
 # Tool Integrations
